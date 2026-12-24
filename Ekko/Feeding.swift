@@ -1,23 +1,10 @@
 import SwiftUI
 import UserNotifications
 
-enum FeedSource: String {
-  case manual = "Manual"
-  case automatic = "Scheduled"
-}
-
 struct FeedCycle {
-  let id = UUID()
-  let source: FeedSource
+  // The feeder uses this number to ignore repeats. Zero means no number.
+  let id = UInt32.random(in: 1...UInt32.max)
   let rotations: Int
-}
-
-struct Feeder {
-  // Replace this local cycle with a command that awaits the feeder's acknowledgement.
-  // Throw on rejection, timeout or partial dispense. Never infer delivery from the clock.
-  func run(_ cycle: FeedCycle) async throws {
-    try await Task.sleep(for: .seconds(3))
-  }
 }
 
 final class FeedAlerts: NSObject, UNUserNotificationCenterDelegate {
@@ -31,42 +18,37 @@ final class FeedAlerts: NSObject, UNUserNotificationCenterDelegate {
 
   func completed(_ cycle: FeedCycle) async throws {
     let content = UNMutableNotificationContent()
-    content.title = "Ekko’s feed cycle complete"
+    content.title = "Ekko’s been fed"
     content.body =
-      "\(cycle.source.rawValue) in-app cycle · \(cycle.rotations) rotation\(cycle.rotations == 1 ? "" : "s")"
+      "The feeder finished \(cycle.rotations) rotation\(cycle.rotations == 1 ? "" : "s")."
     content.sound = UNNotificationSound(named: UNNotificationSoundName("FeedTime.wav"))
     try await UNUserNotificationCenter.current().add(
-      UNNotificationRequest(identifier: cycle.id.uuidString, content: content, trigger: nil))
+      UNNotificationRequest(identifier: "feed-\(cycle.id)", content: content, trigger: nil))
   }
 }
 
 extension Meals {
-  func checkSchedule(at now: Date) {
-    let calendar = Calendar.current
-    let parts = calendar.dateComponents([.hour, .minute], from: now)
-    guard let hour = parts.hour, let minute = parts.minute,
-      minutes == hour * 60 + minute
-    else { return }
-    let day = calendar.startOfDay(for: now).timeIntervalSince1970
-    guard scheduledDay != day else { return }
-    scheduledDay = day
-    // An overlapping manual feed takes precedence.
-    begin(.automatic)
-  }
-
-  func begin(_ source: FeedSource) {
+  func begin() {
     guard cycle == nil else { return }
-    let meal = FeedCycle(source: source, rotations: turns)
+    guard link == .ready, let feeder else {
+      message = link.help
+      return
+    }
+    let meal = FeedCycle(rotations: turns)
     cycle = meal
-    play(source == .manual ? "FeedTime" : "kibble")
+    play("FeedTime")
     Task {
       defer { cycle = nil }
       do {
-        try await Feeder().run(meal)
+        // The feeder must have the portion shown on screen before it starts.
+        if unsent, await !sendSettings() { throw FeederError.offline }
+        try await feeder.feed(id: meal.id, turns: meal.rotations)
       } catch {
-        message = "Feed cycle failed. Check the feeder before retrying."
+        message = error.localizedDescription
         return
       }
+      lastFed = Date()
+      lastFedDaily = false
       if notify {
         do { try await FeedAlerts.shared.completed(meal) } catch {
           message = "Unable to display the feed notification."

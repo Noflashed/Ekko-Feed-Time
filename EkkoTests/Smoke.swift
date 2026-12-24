@@ -5,8 +5,7 @@ final class Smoke: XCTestCase {
     let app = XCUIApplication()
     // Keep foreground banners from covering the settings button during navigation.
     app.launchArguments = [
-      "-notify", "NO", "-scheduledDay",
-      String(Calendar.current.startOfDay(for: Date()).timeIntervalSince1970),
+      "-notify", "NO", "-simulateFeeder", "YES",
     ]
     app.launch()
     let feed = app.buttons["Feed Time"]
@@ -16,7 +15,7 @@ final class Smoke: XCTestCase {
     ).firstMatch
     let original = portion.label
     let amount = Int(original.split(separator: " ").first ?? "") ?? 1
-    let increase = amount < 20
+    let increase = amount < 6
     let expected = "\(increase ? amount + 1 : amount - 1) rotations"
     XCTAssertTrue(app.buttons["Zippy"].exists)
     app.buttons["Zippy"].tap()
@@ -28,7 +27,7 @@ final class Smoke: XCTestCase {
     }
     feed.tap()
     XCTAssertTrue(app.buttons["Yum!"].waitForExistence(timeout: 2))
-    XCTAssertTrue(feed.waitForExistence(timeout: 5))
+    XCTAssertTrue(feed.waitForExistence(timeout: 20))
     app.buttons["Settings"].tap()
     let add = app.buttons[increase ? "More rotations" : "Fewer rotations"]
     XCTAssertTrue(add.waitForExistence(timeout: 3))

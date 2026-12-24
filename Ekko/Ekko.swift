@@ -33,6 +33,8 @@ let sunny = Color(red: 1, green: 0.80, blue: 0.26)
     set {
       let c = Calendar.current.dateComponents([.hour, .minute], from: newValue)
       minutes = (c.hour ?? 8) * 60 + (c.minute ?? 0)
+      click()
+      edited()
     }
   }
   var portion: String { "\(turns) rotation" + (turns == 1 ? "" : "s") }
@@ -43,7 +45,31 @@ let sunny = Color(red: 1, green: 0.80, blue: 0.26)
   }
 
   @Published var cycle: FeedCycle?
-  @AppStorage("scheduledDay") var scheduledDay: Double = -1
+
+  // The feeder keeps these settings too, and runs the daily feed itself.
+  @AppStorage("automatic") var automatic = false
+  @AppStorage("unsent") var unsent = false  // Changed here but not yet on the feeder
+  @AppStorage("homeAddress") var homeAddress = ""
+  @Published var link = FeederLink.searching
+  @Published var maxTurns = 6
+  @Published var lastFed: Date?
+  @Published var lastFedDaily = false
+  var feeder: (any Feeder)?
+  var editedAt = Date.distantPast
+  var clockSent = false
+  var refreshing = false
+  var misses = 0
+  var triedHotspot = false
+
+  func edited() {
+    editedAt = Date()
+    unsent = true
+  }
+  func changeTurns(by amount: Int) {
+    turns = min(max(turns + amount, 1), maxTurns)
+    edited()
+  }
+
   private var buttonAudio = Bundle.main.url(forResource: "click", withExtension: "wav").flatMap {
     try? AVAudioPlayer(contentsOf: $0)
   }
@@ -91,6 +117,19 @@ struct Home: View {
     start = Date()
   }
 
+  @ViewBuilder private var linkBadge: some View {
+    if let label = meals.link.label {
+      Button {
+        meals.click()
+        meals.message = meals.link.help
+      } label: {
+        Text(label).font(.system(size: 15, weight: .heavy, design: .rounded))
+          .lineLimit(1).minimumScaleFactor(0.7)
+          .padding(.horizontal, 14).frame(height: 40)
+      }.buttonStyle(Pop()).padding(.top, 6)
+    }
+  }
+
   var body: some View {
     GeometryReader { outer in
       GeometryReader { g in
@@ -123,6 +162,8 @@ struct Home: View {
               Moon(taps: moonTaps, size: min(82, w * 0.21), reduced: reduced)
             }.buttonStyle(.plain).accessibilityLabel("Zippy")
             Spacer()
+            linkBadge
+            Spacer()
             Button {
               meals.click()
               settings = true
@@ -134,7 +175,7 @@ struct Home: View {
           VStack(spacing: 0) {
             Spacer()
             Button {
-              meals.begin(.manual)
+              meals.begin()
             } label: {
               HStack(spacing: 12) {
                 Image(systemName: feeding ? "heart.fill" : "pawprint.fill").rotationEffect(
@@ -146,11 +187,13 @@ struct Home: View {
               .foregroundStyle(milk).shadow(color: ink.opacity(0.5), radius: 0, y: 2)
               .frame(width: w * 0.78, height: min(h * 0.103, 88))
             }.buttonStyle(Pop(fill: tomato)).disabled(feeding)
-              .accessibilityHint("Simulates feeding. No feeder connected.")
+              .accessibilityHint("Turns the feeder")
             Spacer().frame(height: h * 0.035)
             HStack(spacing: 12) {
               Label(
-                meals.time.formatted(date: .omitted, time: .shortened), systemImage: "clock.fill")
+                meals.automatic
+                  ? meals.time.formatted(date: .omitted, time: .shortened) : "Timer off",
+                systemImage: "clock.fill")
               Circle().frame(width: 5, height: 5)
               Label(meals.portion, systemImage: "arrow.triangle.2.circlepath")
             }.font(.system(size: 17, weight: .heavy, design: .rounded))
@@ -176,10 +219,11 @@ struct Home: View {
     .task(id: phase) {
       guard phase == .active else { return }
       if meals.notify { await meals.notifications(true) }
-      while !Task.isCancelled {
-        meals.checkSchedule(at: Date())
-        try? await Task.sleep(for: .seconds(1))
-      }
+    }
+    .task(id: phase) {
+      if phase == .background { meals.closed() }
+      guard phase == .active else { return }
+      await meals.stayConnected()
     }
     .task(id: phase) {
       guard phase == .active else { return }

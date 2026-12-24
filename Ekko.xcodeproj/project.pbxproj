@@ -23,6 +23,8 @@
 		D77111602C53DED4DB68EB69 /* EkkoSoft.wav in Resources */ = {isa = PBXBuildFile; fileRef = 399F8EF2D999C6838A23C12A /* EkkoSoft.wav */; };
 		E809EC6044FF7B8C27C9F56F /* FeedTime.wav in Resources */ = {isa = PBXBuildFile; fileRef = C9691E4C98A66A565623F3B6 /* FeedTime.wav */; };
 		F3572D2EF897E5AC8CABD412 /* EkkoDouble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 119B08E602D8C75E1713CDCA /* EkkoDouble.wav */; };
+		E1FEEDE200000000000000B1 /* Feeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1FEEDE200000000000000A1 /* Feeder.swift */; };
+		E1FEEDE200000000000000B2 /* Connection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1FEEDE200000000000000A2 /* Connection.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -53,6 +55,8 @@
 		D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		F41988A910F2B20E7D2D50F2 /* Ekko.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ekko.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF7E679DDD84FEC0B4B810CE /* EkkoChirp.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = EkkoChirp.wav; path = Ekko/EkkoChirp.wav; sourceTree = "<group>"; };
+		E1FEEDE200000000000000A1 /* Feeder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Feeder.swift; path = Ekko/Feeder.swift; sourceTree = "<group>"; };
+		E1FEEDE200000000000000A2 /* Connection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Connection.swift; path = Ekko/Connection.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,6 +93,8 @@
 				250239B5E301CFAF1788DBF5 /* Smoke.swift */,
 				CB9BFED6562B5B301A0C96F8 /* click.wav */,
 				8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */,
+				E1FEEDE200000000000000A2 /* Connection.swift */,
+				E1FEEDE200000000000000A1 /* Feeder.swift */,
 				C9691E4C98A66A565623F3B6 /* FeedTime.wav */,
 				79763032114F416DC9A08E27 /* ZippyCall.wav */,
 				119B08E602D8C75E1713CDCA /* EkkoDouble.wav */,
@@ -233,6 +239,8 @@
 				A48E6C27576A75B21C6CAD50 /* Portrait.swift in Sources */,
 				4B299C2BC382E332F4612757 /* Preferences.swift in Sources */,
 				5E44CD9B33C7328B39271E31 /* Feeding.swift in Sources */,
+				E1FEEDE200000000000000B2 /* Connection.swift in Sources */,
+				E1FEEDE200000000000000B1 /* Feeder.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -335,10 +343,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Ekko/Ekko.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Ekko/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Ekko Feed Time";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Ekko talks to your feeder over Wi-Fi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -359,10 +370,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Ekko/Ekko.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Ekko/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Ekko Feed Time";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Ekko talks to your feeder over Wi-Fi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
