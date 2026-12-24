@@ -34,7 +34,7 @@ final class FeedAlerts: NSObject, UNUserNotificationCenterDelegate {
     content.title = "Ekko’s feed cycle complete"
     content.body =
       "\(cycle.source.rawValue) in-app cycle · \(cycle.rotations) rotation\(cycle.rotations == 1 ? "" : "s")"
-    content.sound = .default
+    content.sound = UNNotificationSound(named: UNNotificationSoundName("FeedTime.wav"))
     try await UNUserNotificationCenter.current().add(
       UNNotificationRequest(identifier: cycle.id.uuidString, content: content, trigger: nil))
   }
@@ -58,7 +58,7 @@ extension Meals {
     guard cycle == nil else { return }
     let meal = FeedCycle(source: source, rotations: turns)
     cycle = meal
-    play("kibble")
+    play(source == .manual ? "FeedTime" : "kibble")
     Task {
       defer { cycle = nil }
       do {

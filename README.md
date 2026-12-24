@@ -8,7 +8,7 @@ A SwiftUI iPhone app for Ekko and his moon companion Zippy. Open `Ekko.xcodeproj
 <img src="Previews/Settings.png" width="220" alt="Time, rotations, notifications and sound settings">
 </p>
 
-Tap Ekko's ears, nose or cheeks. Tap Zippy to bounce the moon and cycle through a snack, a nap, a sneeze, bubble gum and a butterfly. These five animations also play occasionally while idle. Reduce Motion disables the idle tricks. The sound toggle controls in-app effects. Notification sound follows iOS notification settings.
+Tap Ekko’s ears, nose or cheeks to play his soft call, chirp or double meow. The mouth animation follows the loudness of each recording, including while muted. Tap Zippy to bounce the moon and cycle through a snack, a nap, a sneeze, bubble gum and a butterfly. These five animations also play occasionally while idle. Reduce Motion disables the idle tricks. The sound toggle controls in-app effects. Notification sound follows iOS notification settings.
 
 ## Connecting the feeder
 
@@ -21,6 +21,6 @@ The current three-second local cycle operates without hardware. It cannot dispen
 
 ## Tests
 
-Run Product → Test in Xcode on a fresh simulator with the default one rotation. The UI test checks the home screen, feed interaction, settings and rotation persistence. Notification banners are suppressed for the test process. Verify alerts separately with notifications enabled and the app active at the selected minute.
+Run Product → Test in Xcode on a simulator. The UI test checks the home screen, feed interaction, settings and rotation persistence. Notification banners are suppressed for the test process. Verify alerts separately with notifications enabled and the app active at the selected minute.
 
 The project includes the four original background designs. Only Breakfast-Club.png is bundled. The app icon and moon are in Ekko/Assets.xcassets. Audio effects are local WAV files.

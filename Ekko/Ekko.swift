@@ -81,7 +81,7 @@ struct Home: View {
     guard !feeding else { return }
     action = kind
     start = Date()
-    meals.play(kind == .pet ? "purr" : "meow")
+    if let call = kind.call { meals.play(call.file) }
   }
 
   func trick() {
@@ -116,7 +116,7 @@ struct Home: View {
           }
           HStack(alignment: .top) {
             Button {
-              meals.click()
+              meals.play("ZippyCall")
               moonTaps += 1
               trick()
             } label: {
@@ -134,7 +134,6 @@ struct Home: View {
           VStack(spacing: 0) {
             Spacer()
             Button {
-              meals.click()
               meals.begin(.manual)
             } label: {
               HStack(spacing: 12) {

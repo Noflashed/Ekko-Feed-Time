@@ -8,18 +8,21 @@
 
 /* Begin PBXBuildFile section */
 		265B24AA69E791572061DAA7 /* Breakfast-Club.png in Resources */ = {isa = PBXBuildFile; fileRef = D00BE43873EF42E31D3C0A72 /* Breakfast-Club.png */; };
-		26A7B261058570AC3C503A14 /* meow.wav in Resources */ = {isa = PBXBuildFile; fileRef = B26FBE047942A6CE11BCEAEF /* meow.wav */; };
+		381A011C47F6367747E1D50B /* ZippyCall.wav in Resources */ = {isa = PBXBuildFile; fileRef = 79763032114F416DC9A08E27 /* ZippyCall.wav */; };
 		381D394F580AD5FE51E7D71E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 68373A341E924E97DF5FF277 /* Assets.xcassets */; };
 		3D58374C60DCB4D8514746B6 /* Smoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250239B5E301CFAF1788DBF5 /* Smoke.swift */; };
 		4B299C2BC382E332F4612757 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D647C450259B8D78CA04801 /* Preferences.swift */; };
 		5E44CD9B33C7328B39271E31 /* Feeding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */; };
-		7B96FED37D918D19DD1BF377 /* purr.wav in Resources */ = {isa = PBXBuildFile; fileRef = DAEA4E88295D588A9850A2EE /* purr.wav */; };
 		95007C64E68E8C1A32F7CF29 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */; };
+		981D330D4AF85E828643593B /* EkkoChirp.wav in Resources */ = {isa = PBXBuildFile; fileRef = FF7E679DDD84FEC0B4B810CE /* EkkoChirp.wav */; };
 		A48E6C27576A75B21C6CAD50 /* Portrait.swift in Sources */ = {isa = PBXBuildFile; fileRef = 676EE3745A12100A81A30C7E /* Portrait.swift */; };
 		AE9EE851314BF75ABEE05F2C /* Ekko.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C08C3BE9114507A83A162D3 /* Ekko.swift */; };
 		B0405A914895FAB25E989C6A /* kibble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2588C3B4238FECEC6D9C7453 /* kibble.wav */; };
 		B1EA170D3A75834D59B0037E /* click.wav in Resources */ = {isa = PBXBuildFile; fileRef = CB9BFED6562B5B301A0C96F8 /* click.wav */; };
 		C39375813E3E23C74AD99AEA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */; };
+		D77111602C53DED4DB68EB69 /* EkkoSoft.wav in Resources */ = {isa = PBXBuildFile; fileRef = 399F8EF2D999C6838A23C12A /* EkkoSoft.wav */; };
+		E809EC6044FF7B8C27C9F56F /* FeedTime.wav in Resources */ = {isa = PBXBuildFile; fileRef = C9691E4C98A66A565623F3B6 /* FeedTime.wav */; };
+		F3572D2EF897E5AC8CABD412 /* EkkoDouble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 119B08E602D8C75E1713CDCA /* EkkoDouble.wav */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,20 +36,23 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		119B08E602D8C75E1713CDCA /* EkkoDouble.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = EkkoDouble.wav; path = Ekko/EkkoDouble.wav; sourceTree = "<group>"; };
 		250239B5E301CFAF1788DBF5 /* Smoke.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Smoke.swift; path = EkkoTests/Smoke.swift; sourceTree = "<group>"; };
 		2588C3B4238FECEC6D9C7453 /* kibble.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = kibble.wav; path = Ekko/kibble.wav; sourceTree = "<group>"; };
 		35C27EF4A2084FFD6DA03508 /* EkkoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EkkoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		399F8EF2D999C6838A23C12A /* EkkoSoft.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = EkkoSoft.wav; path = Ekko/EkkoSoft.wav; sourceTree = "<group>"; };
 		676EE3745A12100A81A30C7E /* Portrait.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Portrait.swift; path = Ekko/Portrait.swift; sourceTree = "<group>"; };
 		68373A341E924E97DF5FF277 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Ekko/Assets.xcassets; sourceTree = "<group>"; };
+		79763032114F416DC9A08E27 /* ZippyCall.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = ZippyCall.wav; path = Ekko/ZippyCall.wav; sourceTree = "<group>"; };
 		7C08C3BE9114507A83A162D3 /* Ekko.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Ekko.swift; path = Ekko/Ekko.swift; sourceTree = "<group>"; };
 		8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Feeding.swift; path = Ekko/Feeding.swift; sourceTree = "<group>"; };
 		9D647C450259B8D78CA04801 /* Preferences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Preferences.swift; path = Ekko/Preferences.swift; sourceTree = "<group>"; };
-		B26FBE047942A6CE11BCEAEF /* meow.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = meow.wav; path = Ekko/meow.wav; sourceTree = "<group>"; };
+		C9691E4C98A66A565623F3B6 /* FeedTime.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = FeedTime.wav; path = Ekko/FeedTime.wav; sourceTree = "<group>"; };
 		CB9BFED6562B5B301A0C96F8 /* click.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = click.wav; path = Ekko/click.wav; sourceTree = "<group>"; };
 		D00BE43873EF42E31D3C0A72 /* Breakfast-Club.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "Breakfast-Club.png"; sourceTree = "<group>"; };
 		D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		DAEA4E88295D588A9850A2EE /* purr.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = purr.wav; path = Ekko/purr.wav; sourceTree = "<group>"; };
 		F41988A910F2B20E7D2D50F2 /* Ekko.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ekko.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF7E679DDD84FEC0B4B810CE /* EkkoChirp.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = EkkoChirp.wav; path = Ekko/EkkoChirp.wav; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -78,13 +84,16 @@
 				676EE3745A12100A81A30C7E /* Portrait.swift */,
 				9D647C450259B8D78CA04801 /* Preferences.swift */,
 				2588C3B4238FECEC6D9C7453 /* kibble.wav */,
-				B26FBE047942A6CE11BCEAEF /* meow.wav */,
-				DAEA4E88295D588A9850A2EE /* purr.wav */,
 				D00BE43873EF42E31D3C0A72 /* Breakfast-Club.png */,
 				68373A341E924E97DF5FF277 /* Assets.xcassets */,
 				250239B5E301CFAF1788DBF5 /* Smoke.swift */,
 				CB9BFED6562B5B301A0C96F8 /* click.wav */,
 				8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */,
+				C9691E4C98A66A565623F3B6 /* FeedTime.wav */,
+				79763032114F416DC9A08E27 /* ZippyCall.wav */,
+				119B08E602D8C75E1713CDCA /* EkkoDouble.wav */,
+				399F8EF2D999C6838A23C12A /* EkkoSoft.wav */,
+				FF7E679DDD84FEC0B4B810CE /* EkkoChirp.wav */,
 			);
 			sourceTree = "<group>";
 		};
@@ -187,11 +196,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				B0405A914895FAB25E989C6A /* kibble.wav in Resources */,
-				26A7B261058570AC3C503A14 /* meow.wav in Resources */,
-				7B96FED37D918D19DD1BF377 /* purr.wav in Resources */,
 				265B24AA69E791572061DAA7 /* Breakfast-Club.png in Resources */,
 				381D394F580AD5FE51E7D71E /* Assets.xcassets in Resources */,
 				B1EA170D3A75834D59B0037E /* click.wav in Resources */,
+				E809EC6044FF7B8C27C9F56F /* FeedTime.wav in Resources */,
+				381A011C47F6367747E1D50B /* ZippyCall.wav in Resources */,
+				F3572D2EF897E5AC8CABD412 /* EkkoDouble.wav in Resources */,
+				D77111602C53DED4DB68EB69 /* EkkoSoft.wav in Resources */,
+				981D330D4AF85E828643593B /* EkkoChirp.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
