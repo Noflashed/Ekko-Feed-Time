@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		265B24AA69E791572061DAA7 /* Breakfast-Club.png in Resources */ = {isa = PBXBuildFile; fileRef = D00BE43873EF42E31D3C0A72 /* Breakfast-Club.png */; };
+		26A7B261058570AC3C503A14 /* meow.wav in Resources */ = {isa = PBXBuildFile; fileRef = B26FBE047942A6CE11BCEAEF /* meow.wav */; };
+		381D394F580AD5FE51E7D71E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 68373A341E924E97DF5FF277 /* Assets.xcassets */; };
+		3D58374C60DCB4D8514746B6 /* Smoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250239B5E301CFAF1788DBF5 /* Smoke.swift */; };
+		4B299C2BC382E332F4612757 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D647C450259B8D78CA04801 /* Preferences.swift */; };
+		5E44CD9B33C7328B39271E31 /* Feeding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */; };
+		7B96FED37D918D19DD1BF377 /* purr.wav in Resources */ = {isa = PBXBuildFile; fileRef = DAEA4E88295D588A9850A2EE /* purr.wav */; };
+		95007C64E68E8C1A32F7CF29 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */; };
+		A48E6C27576A75B21C6CAD50 /* Portrait.swift in Sources */ = {isa = PBXBuildFile; fileRef = 676EE3745A12100A81A30C7E /* Portrait.swift */; };
+		AE9EE851314BF75ABEE05F2C /* Ekko.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C08C3BE9114507A83A162D3 /* Ekko.swift */; };
+		B0405A914895FAB25E989C6A /* kibble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2588C3B4238FECEC6D9C7453 /* kibble.wav */; };
+		B1EA170D3A75834D59B0037E /* click.wav in Resources */ = {isa = PBXBuildFile; fileRef = CB9BFED6562B5B301A0C96F8 /* click.wav */; };
+		C39375813E3E23C74AD99AEA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1D8107E726B53A21A6F19318 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96909433F1602E10A9A72E87 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 858CC92F37E19E3A22FE93CA;
+			remoteInfo = Ekko;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		250239B5E301CFAF1788DBF5 /* Smoke.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Smoke.swift; path = EkkoTests/Smoke.swift; sourceTree = "<group>"; };
+		2588C3B4238FECEC6D9C7453 /* kibble.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = kibble.wav; path = Ekko/kibble.wav; sourceTree = "<group>"; };
+		35C27EF4A2084FFD6DA03508 /* EkkoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EkkoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		676EE3745A12100A81A30C7E /* Portrait.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Portrait.swift; path = Ekko/Portrait.swift; sourceTree = "<group>"; };
+		68373A341E924E97DF5FF277 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Ekko/Assets.xcassets; sourceTree = "<group>"; };
+		7C08C3BE9114507A83A162D3 /* Ekko.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Ekko.swift; path = Ekko/Ekko.swift; sourceTree = "<group>"; };
+		8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Feeding.swift; path = Ekko/Feeding.swift; sourceTree = "<group>"; };
+		9D647C450259B8D78CA04801 /* Preferences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Preferences.swift; path = Ekko/Preferences.swift; sourceTree = "<group>"; };
+		B26FBE047942A6CE11BCEAEF /* meow.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = meow.wav; path = Ekko/meow.wav; sourceTree = "<group>"; };
+		CB9BFED6562B5B301A0C96F8 /* click.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = click.wav; path = Ekko/click.wav; sourceTree = "<group>"; };
+		D00BE43873EF42E31D3C0A72 /* Breakfast-Club.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "Breakfast-Club.png"; sourceTree = "<group>"; };
+		D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DAEA4E88295D588A9850A2EE /* purr.wav */ = {isa = PBXFileReference; includeInIndex = 1; name = purr.wav; path = Ekko/purr.wav; sourceTree = "<group>"; };
+		F41988A910F2B20E7D2D50F2 /* Ekko.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ekko.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D122A3BD44FEB2F9D92BA18A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C39375813E3E23C74AD99AEA /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F87FF8FFCC0A7F5846061179 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95007C64E68E8C1A32F7CF29 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		43E343C756B74B7308B15A3B = {
+			isa = PBXGroup;
+			children = (
+				55D8F4B0BEDFCF9090B5E45D /* Products */,
+				FCFD64F5B62E0EF14462BF51 /* Frameworks */,
+				7C08C3BE9114507A83A162D3 /* Ekko.swift */,
+				676EE3745A12100A81A30C7E /* Portrait.swift */,
+				9D647C450259B8D78CA04801 /* Preferences.swift */,
+				2588C3B4238FECEC6D9C7453 /* kibble.wav */,
+				B26FBE047942A6CE11BCEAEF /* meow.wav */,
+				DAEA4E88295D588A9850A2EE /* purr.wav */,
+				D00BE43873EF42E31D3C0A72 /* Breakfast-Club.png */,
+				68373A341E924E97DF5FF277 /* Assets.xcassets */,
+				250239B5E301CFAF1788DBF5 /* Smoke.swift */,
+				CB9BFED6562B5B301A0C96F8 /* click.wav */,
+				8CF49B4AE5FF99CA1D853DA5 /* Feeding.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		55D8F4B0BEDFCF9090B5E45D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F41988A910F2B20E7D2D50F2 /* Ekko.app */,
+				35C27EF4A2084FFD6DA03508 /* EkkoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DA9F2CD05C033451286F98A0 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				D12D5A39ADAB7F8325EDF8D7 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		FCFD64F5B62E0EF14462BF51 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DA9F2CD05C033451286F98A0 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2602D7FB81A552D3A97FF4DF /* EkkoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22451967D9A0E7AB2D6CA152 /* Build configuration list for PBXNativeTarget "EkkoTests" */;
+			buildPhases = (
+				52B37F5E78D7995CE7FC39DB /* Sources */,
+				D122A3BD44FEB2F9D92BA18A /* Frameworks */,
+				CF83F4B6A8A4D70423BA1C9B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2780BB30B3FD567F39A768F1 /* PBXTargetDependency */,
+			);
+			name = EkkoTests;
+			productName = EkkoTests;
+			productReference = 35C27EF4A2084FFD6DA03508 /* EkkoTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		858CC92F37E19E3A22FE93CA /* Ekko */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6CF345C74D79B83E1E241F80 /* Build configuration list for PBXNativeTarget "Ekko" */;
+			buildPhases = (
+				BBE1D5D100D9D17B1077CC34 /* Sources */,
+				F87FF8FFCC0A7F5846061179 /* Frameworks */,
+				1039A269CC0F541B57BFB68C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ekko;
+			productName = Ekko;
+			productReference = F41988A910F2B20E7D2D50F2 /* Ekko.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96909433F1602E10A9A72E87 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 22715B3A5531CE79981E7F5E /* Build configuration list for PBXProject "Ekko" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 43E343C756B74B7308B15A3B;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 55D8F4B0BEDFCF9090B5E45D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				858CC92F37E19E3A22FE93CA /* Ekko */,
+				2602D7FB81A552D3A97FF4DF /* EkkoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1039A269CC0F541B57BFB68C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0405A914895FAB25E989C6A /* kibble.wav in Resources */,
+				26A7B261058570AC3C503A14 /* meow.wav in Resources */,
+				7B96FED37D918D19DD1BF377 /* purr.wav in Resources */,
+				265B24AA69E791572061DAA7 /* Breakfast-Club.png in Resources */,
+				381D394F580AD5FE51E7D71E /* Assets.xcassets in Resources */,
+				B1EA170D3A75834D59B0037E /* click.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF83F4B6A8A4D70423BA1C9B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		52B37F5E78D7995CE7FC39DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D58374C60DCB4D8514746B6 /* Smoke.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBE1D5D100D9D17B1077CC34 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE9EE851314BF75ABEE05F2C /* Ekko.swift in Sources */,
+				A48E6C27576A75B21C6CAD50 /* Portrait.swift in Sources */,
+				4B299C2BC382E332F4612757 /* Preferences.swift in Sources */,
+				5E44CD9B33C7328B39271E31 /* Feeding.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2780BB30B3FD567F39A768F1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Ekko;
+			target = 858CC92F37E19E3A22FE93CA /* Ekko */;
+			targetProxy = 1D8107E726B53A21A6F19318 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D9E8E62A7E06748423ADBBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = au.nathanborg.EkkoTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Ekko;
+			};
+			name = Debug;
+		};
+		264B76CC8E22C3AB2E44062E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8AD19E16E4B166F26BBB2091 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = au.nathanborg.EkkoTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Ekko;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BCB4D460422F94F1207B590C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Ekko Feed Time";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = au.nathanborg.EkkoFeedTime;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D818049799B87408308B1CD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Ekko Feed Time";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = au.nathanborg.EkkoFeedTime;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FD275B420B629D4EB1527CB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22451967D9A0E7AB2D6CA152 /* Build configuration list for PBXNativeTarget "EkkoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8AD19E16E4B166F26BBB2091 /* Release */,
+				0D9E8E62A7E06748423ADBBA /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		22715B3A5531CE79981E7F5E /* Build configuration list for PBXProject "Ekko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD275B420B629D4EB1527CB6 /* Debug */,
+				264B76CC8E22C3AB2E44062E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6CF345C74D79B83E1E241F80 /* Build configuration list for PBXNativeTarget "Ekko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCB4D460422F94F1207B590C /* Release */,
+				D818049799B87408308B1CD3 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 96909433F1602E10A9A72E87 /* Project object */;
+}
